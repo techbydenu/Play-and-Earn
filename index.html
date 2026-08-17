@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play & Earn — Prank</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">🎮 Play<span>&</span>Earn</div>
+    <div class="badge">DEMO</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Play games.<br><span>Earn rewards.</span></h1>
+      <p class="sub">A harmless prank demo — no real money or personal data is collected.</p>
+    </section>
+
+    <section class="balance-card">
+      <div>
+        <small>YOUR BALANCE</small>
+        <div id="balance">Rs. 48,750.00</div>
+      </div>
+      <div class="coin">💰</div>
+    </section>
+
+    <section class="games">
+      <h2>Quick Games</h2>
+      <div class="game-grid">
+        <button class="game" data-reward="1250">🎯<b>Lucky Tap</b><small>Win up to Rs. 1,250</small></button>
+        <button class="game" data-reward="500">🃏<b>Card Flip</b><small>Win up to Rs. 500</small></button>
+        <button class="game" data-reward="2500">🎁<b>Mystery Box</b><small>Win up to Rs. 2,500</small></button>
+      </div>
+    </section>
+
+    <button id="withdraw" class="withdraw">WITHDRAW Rs. 48,750</button>
+    <p class="fine">Demo only • No actual payment is made</p>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <div id="spinner" class="spinner"></div>
+    <div id="modalTitle">Processing...</div>
+    <div id="modalText">Please wait</div>
+    <div id="progress"><div id="bar"></div></div>
+    <button id="close" class="close hidden">Continue</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

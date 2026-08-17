@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;min-height:100vh;background:#090b12;color:#fff}
+.app{max-width:520px;margin:auto;min-height:100vh;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 0 28px}
+.logo{font-size:22px;font-weight:900}.logo span{color:#61ff9a}
+.badge{font-size:11px;font-weight:800;padding:6px 9px;border:1px solid #303541;border-radius:999px;color:#aeb5c3}
+.hero{padding:22px 4px 26px}.eyebrow{font-size:12px;color:#7d8799;letter-spacing:2px;font-weight:800}
+h1{font-size:42px;line-height:1.02;margin:8px 0 12px}h1 span{color:#61ff9a}
+.sub{color:#929aaa;line-height:1.5;margin:0}
+.balance-card{display:flex;justify-content:space-between;align-items:center;padding:22px;border-radius:22px;background:linear-gradient(135deg,#171d2b,#10151f);border:1px solid #252c3a;box-shadow:0 18px 50px #0006}
+.balance-card small{color:#8992a3;font-size:11px;font-weight:800;letter-spacing:1px}
+#balance{font-size:30px;font-weight:900;margin-top:6px}.coin{font-size:42px}
+.games{margin-top:30px}h2{font-size:18px;margin-bottom:14px}
+.game-grid{display:grid;grid-template-columns:1fr;gap:10px}.game{display:grid;grid-template-columns:42px 1fr;grid-template-rows:1fr 1fr;text-align:left;align-items:center;padding:14px;border:1px solid #252c3a;border-radius:17px;background:#111620;color:white;cursor:pointer}
+.game:hover{border-color:#61ff9a;transform:translateY(-1px)}.game:first-letter{font-size:26px}
+.game b{font-size:15px}.game small{grid-column:2;color:#858e9f}
+.withdraw{width:100%;margin-top:28px;padding:18px;border:0;border-radius:16px;background:#61ff9a;color:#07100b;font-size:15px;font-weight:950;cursor:pointer;box-shadow:0 10px 30px #61ff9a22}
+.withdraw:active{transform:scale(.98)}.fine{text-align:center;color:#5f6878;font-size:11px;margin-top:12px}
+.modal{position:fixed;inset:0;background:#05060bd9;display:grid;place-items:center;padding:20px;z-index:10}.hidden{display:none!important}
+.modal-box{width:min(440px,100%);padding:30px 24px;border-radius:24px;background:#10141e;border:1px solid #2a3140;text-align:center;box-shadow:0 25px 90px #000}
+.spinner{width:48px;height:48px;border:4px solid #303746;border-top-color:#61ff9a;border-radius:50%;margin:0 auto 20px;animation:spin 1s linear infinite}
+#modalTitle{font-size:24px;font-weight:900}#modalText{color:#929aaa;margin:10px 0 18px;min-height:22px}
+#progress{height:8px;background:#242b38;border-radius:20px;overflow:hidden}#bar{height:100%;width:0;background:#61ff9a;transition:width .25s}
+.close{margin-top:22px;padding:13px 20px;border:0;border-radius:12px;background:#61ff9a;font-weight:900;cursor:pointer}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:380px){h1{font-size:36px}#balance{font-size:25px}}
